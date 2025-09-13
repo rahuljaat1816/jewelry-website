@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeraki Jewels</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #333; }
+    header { background: #111; color: #fff; padding: 20px; text-align: center; }
+    header h1 { margin-bottom: 5px; }
+    header p { font-size: 14px; color: #ccc; }
+    nav { display: flex; justify-content: center; gap: 20px; margin-top: 10px; flex-wrap: wrap; }
+    nav a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    .hero { background: url('https://via.placeholder.com/1200x300') center/cover no-repeat; padding: 80px 20px; color: #fff; text-align: center; }
+    .hero h2 { font-size: 36px; margin-bottom: 10px; }
+    .hero p { font-size: 18px; }
+
+    .offers { background: #ffd700; padding: 20px; text-align: center; margin: 30px 0; }
+    .offers h2 { margin-bottom: 10px; }
+    .offers p { font-weight: bold; margin: 5px 0; }
+
+    .container { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+    .category { margin-bottom: 50px; }
+    .category h2 { margin-bottom: 20px; border-left: 5px solid #111; padding-left: 10px; }
+
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+    .product-card { background: #fff; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: 0.3s; }
+    .product-card:hover { transform: translateY(-5px); }
+    .product-card img { width: 100%; border-radius: 10px; }
+    .product-card h3 { margin: 10px 0; font-size: 18px; }
+    .product-card p { font-size: 14px; color: #666; }
+    .product-card button { margin-top: 10px; padding: 10px 15px; border: none; border-radius: 5px; background: #111; color: #fff; cursor: pointer; }
+    .product-card button:hover { background: #444; }
+
+    .about { background: #eee; padding: 30px; text-align: center; }
+    .about h2 { margin-bottom: 10px; }
+    .about p { max-width: 800px; margin: auto; color: #555; }
+
+    footer { background: #111; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
+    .social { margin-top: 10px; }
+    .social a { color: #ffd700; margin: 0 10px; text-decoration: none; font-size: 18px; }
+    .whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: #fff; padding: 12px 18px; border-radius: 50px; text-decoration: none; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Zeraki Jewels</h1>
+    <p>Founded by 2 School Friends • 9 Lakh+ Happy Customers</p>
+    <nav>
+      <a href="#earrings">Earrings</a>
+      <a href="#necklaces">Necklaces</a>
+      <a href="#chains">Chains</a>
+      <a href="#rings">Rings</a>
+      <a href="#bracelets">Bracelets</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Exclusive Jewelry Collection</h2>
+    <p>Shine with elegance and style</p>
+  </div>
+
+  <div class="offers">
+    <h2>Special Offers</h2>
+    <p>Mangalsutra: Buy 1 Get 1 FREE</p>
+    <p>Bangles: Buy 1 Get 2 FREE</p>
+    <p>Easy Exchange Available</p>
+  </div>
+
+  <div class="container">
+    <!-- Earrings -->
+    <section id="earrings" class="category">
+      <h2>Earrings</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Earring">
+          <h3>Gold Earring</h3>
+          <p>Elegant gold earring for every occasion.</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Necklaces -->
+    <section id="necklaces" class="category">
+      <h2>Necklaces</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Necklace">
+          <h3>Pearl Necklace</h3>
+          <p>Classic pearl necklace with shine.</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chains -->
+    <section id="chains" class="category">
+      <h2>Chains</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Chain">
+          <h3>Gold Chain</h3>
+          <p>Premium 22K gold chain.</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rings -->
+    <section id="rings" class="category">
+      <h2>Rings</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Ring">
+          <h3>Diamond Ring</h3>
+          <p>Perfect ring for engagements.</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bracelets -->
+    <section id="bracelets" class="category">
+      <h2>Bracelets</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/200" alt="Bracelet">
+          <h3>Silver Bracelet</h3>
+          <p>Stylish bracelet for daily wear.</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="about">
+    <h2>About Zeraki Jewels</h2>
+    <p>Founded by two school friends, Zeraki Jewels has been serving customers with elegant and affordable jewelry. With over 9 lakh happy customers, we aim to bring shine and confidence to every individual through our exclusive collections.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Zeraki Jewels | All Rights Reserved</p>
+    <div class="social">
+      <a href="#">YouTube</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/1234567890" class="whatsapp">WhatsApp Us</a>
+</body>
+</html>
